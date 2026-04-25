@@ -7,8 +7,9 @@ Se ha desarrollado un calendario de eventos semanal que permite navegar entre lo
 
 ## 🚀 Lo que se trabajó:
 - **UI/UX Avanzado**: Implementación de un diseño basado en gradientes y "Glassmorphism" para una apariencia profesional.
-- **Navegación Dinámica**: Selector de días con animaciones suaves al cambiar de fecha.
-- **Gestión de Fechas**: Lógica en Dart para calcular automáticamente los días de la semana actual.
+- **Calendario Completo**: Integración de `table_calendar` para navegación por meses y años, no solo semanal.
+- **Eventos y Marcadores**: Visualización de eventos con marcadores visuales en los días correspondientes.
+- **Vistas Múltiples**: Soporte para formatos de mes, dos semanas y semana.
 - **Layout Multiplataforma**: Estructura flexible usando `Expanded`, `Row` y `Column` para asegurar que el diseño llene toda la pantalla.
 
 ## 🛠️ Tecnologías
